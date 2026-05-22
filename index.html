@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Product Card</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Cart Counter -->
+  <div class="cart-info">
+    Koszyk:
+    <span id="count">0</span>
+  </div>
+
+  <!-- Card -->
+  <div class="karta">
+
+    <img
+      src="zdjecie.jpg"
+      alt="kategoria"
+    >
+
+    <div class="kategoria">
+
+      <p class="kategoria">
+        kategoria
+      </p>
+
+      <div class="cena">
+
+        <span class="obecna-cena">
+          149.99PLN
+        </span>
+
+        <span class="stara-cena">
+          169.99PLN
+        </span>
+
+      </div>
+
+      <!-- Button -->
+      <button id="cart-btn">
+        Add to Cart
+      </button>
+
+      <p id="message"></p>
+
+    </div>
+
+  </div>
+
+  <script>
+
+    let count = 0;
+
+    const button = document.getElementById("cart-btn");
+    const counter = document.getElementById("count");
+    const message = document.getElementById("message");
+
+    button.addEventListener("click", () => {
+
+      count++;
+
+      counter.textContent = count;
+
+      message.textContent = "Produkt dodany do koszyka!";
+
+      button.textContent = "dodano!";
+      button.style.background = "hsl(158, 42%, 18%)";
+
+    });
+
+  </script>
+
+</body>
+</html>

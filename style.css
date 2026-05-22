@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: hsl(30, 38%, 92%);
+  font-family: "Montserrat", sans-serif;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Cart */
+
+.cart-info {
+  margin-bottom: 20px;
+
+  font-size: 20px;
+  font-weight: 700;
+
+  color: hsl(212, 21%, 14%);
+}
+
+/* Card */
+
+.card {
+  display: flex;
+
+  max-width: 600px;
+
+  background: hsl(0, 0%, 100%);
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Image */
+
+.card img {
+  width: 50%;
+  object-fit: cover;
+}
+
+/* Content */
+
+.content {
+  padding: 32px;
+}
+
+.category {
+  color: hsl(228, 12%, 48%);
+
+  letter-spacing: 5px;
+
+  font-size: 12px;
+
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-family: "Fraunces", serif;
+
+  color: hsl(212, 21%, 14%);
+
+  margin-bottom: 24px;
+
+  line-height: 1;
+}
+
+.description {
+  color: hsl(228, 12%, 48%);
+
+  font-size: 14px;
+
+  line-height: 1.6;
+
+  margin-bottom: 24px;
+}
+
+/* Price */
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  margin-bottom: 24px;
+}
+
+.current-price {
+  font-family: "Fraunces", serif;
+
+  font-size: 32px;
+
+  color: hsl(158, 36%, 37%);
+}
+
+.old-price {
+  color: hsl(228, 12%, 48%);
+
+  text-decoration: line-through;
+}
+
+/* Button */
+
+button {
+  width: 100%;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: hsl(158, 36%, 37%);
+
+  color: white;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  background: hsl(158, 42%, 18%);
+}
+
+/* Message */
+
+#message {
+  margin-top: 15px;
+
+  color: hsl(158, 36%, 37%);
+
+  font-weight: 700;
+
+  text-align: center;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .card {
+    flex-direction: column;
+  }
+
+  .card img {
+    width: 100%;
+    height: 250px;
+  }
+
+  .content {
+    padding: 24px;
+  }
+}
